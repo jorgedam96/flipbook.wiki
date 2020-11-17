@@ -27,6 +27,8 @@ En este caso, observamos una interfaz dotada por elementos interactivos, siendo 
 
 
 Fuente:https://es.wikipedia.org/wiki/Interfaz_de_usuario#:~:text=La%20interfaz%20de%20usuario%20es,el%20usuario%20y%20el%20equipo.
+
+
 Paleta de colores
 
 
