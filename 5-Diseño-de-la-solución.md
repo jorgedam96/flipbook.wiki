@@ -52,25 +52,6 @@ Diagrama Entidad-Relación
 
 
 
-Estructura de la Base de datos
-
-
-
-![](https://github.com/jorgedam96/flipbook/blob/main/img/Diagrama_html_bad6a6f83de1849b.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
