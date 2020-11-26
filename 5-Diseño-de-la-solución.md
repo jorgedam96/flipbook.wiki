@@ -48,9 +48,12 @@ Fuente: https://www.facilcloud.com/noticias/sql-vs-nosql-which-one-should-i-use/
 Diagrama Entidad-Relación
 
 
-![](https://github.com/jorgedam96/flipbook/blob/main/img/Diagrama_html_4d00ce116dc227d9.png)
+![](https://github.com/jorgedam96/flipbook/blob/main/img/Captura de pantalla de 2020-11-26 02-04-36.png)
+
+Estructura de la base de datos
 
 
+![](https://github.com/jorgedam96/flipbook/blob/main/img/Captura de pantalla de 2020-11-26 02-09-23.png)
 
 
 
@@ -60,7 +63,7 @@ Diagrama de Clases
 En ingeniería de software, un diagrama de clases en Lenguaje Unificado de Modelado (UML) es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos) y las relaciones entre los objetos.
 
 
-![](https://github.com/jorgedam96/flipbook/blob/main/img/Diagrama_html_f3d45ef7a774c3e6.png)
+![](https://github.com/jorgedam96/flipbook/blob/main/img/Captura de pantalla de 2020-11-26 02-02-15.png)
 
 
 
