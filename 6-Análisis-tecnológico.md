@@ -5,6 +5,7 @@ Cuando se lanzó Google Play en 2008 creando un competidor para la App Store, lo
 Existe una solución para esto, Kotlin Multiplatform Mobile, es una tecnología bastante nueva, pero está respaldada por una de las empresas de desarrollo más importantes de la actualidad, JetBrains.
  
 
+![](https://github.com/jorgedam96/flipbook/blob/main/img/kmm.jpg)
 
 
 
@@ -29,4 +30,7 @@ Servidor.
 SpringBoot permite configurar contenedores o servidores web Apache Tomcat, estructurar la aplicación, tener todas las dependencias en un formato legible en un archivo POM para la gestión Maven o conectar con la base de datos, todo en un momento. SpringBoot permite comenzar a desarrollar microservicios casi de inmediato e implementar sin complicaciones, incorpora JPA(Java Persistence Api) como ORM(Object Relational Mapping) así que, ahorraría la mayoría de DML(Data Manipulation Language) y DDL(Data Description Language) en base de datos y podría usar JPQL(Java Persistence Query Language) cuando necesitase una consulta más específica.
 Como base de datos he dudado entre PostgreSQL y MySQL pero me he decidido por MySQL ya que es mas sencilla de configurar, aunque, daría igual utilizar una u otra, ya que, gracias a JPA para el programador es transparente la base de datos que haya detrás. Es por esto que lo he elegido como framework para el backend.
 Otra opción posible sería hacer un web service con  PHP y Mysql pero lo he descartado ya que no tendría la misma seguridad a parte de JWT y me quedaría un código menos limpio.
+
+![](https://github.com/jorgedam96/flipbook/blob/main/img/microservicios.png)
+
  
