@@ -1,6 +1,6 @@
 ### Análisis tecnológico
 
-Dispositivos móviles.
+### Dispositivos móviles.
 Cuando se lanzó Google Play en 2008 creando un competidor para la App Store, los desarrolladores se vieron preocupados por un desafío simple: cómo crear aplicaciones que puedan ejecutarse en iOS y Android sin duplicar todo el trabajo.
 Existe una solución para esto, Kotlin Multiplatform Mobile, es una tecnología bastante nueva, pero está respaldada por una de las empresas de desarrollo más importantes de la actualidad, JetBrains.
  
